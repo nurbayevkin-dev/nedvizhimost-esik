@@ -48,32 +48,26 @@
     </style>
   </head>
   <body>
-    <div class="catalog">
-      <header class="catalog__header flex flex-col items-start gap-4 rounded-lg border border-outline-variant bg-surface/90 px-4 py-3 shadow-level-1 min-[521px]:flex-row min-[521px]:items-center min-[521px]:justify-between">
+    <div class="catalog mt-2 mb-6 pt-0 sm:mt-6 sm:mb-6 sm:pt-5">
+      <header class="catalog__header flex flex-col items-start gap-2 rounded-lg border border-outline-variant bg-surface/90 px-4 py-2 shadow-level-1 min-[521px]:flex-row min-[521px]:items-center min-[521px]:justify-between min-[521px]:gap-4 min-[521px]:py-3">
         <p class="catalog__brand m-0 font-heading text-label leading-[1.4] font-normal uppercase tracking-[0.12em] text-on-surface">Коммерческая недвижимость <span class="text-primary">·</span> Есик</p>
-        <div class="catalog__contact flex flex-col items-start gap-2 min-[521px]:flex-row min-[521px]:items-center min-[521px]:gap-3">
+        <div class="catalog__contact flex w-full flex-col items-start gap-2 min-[360px]:flex-row min-[360px]:items-center min-[521px]:w-auto min-[521px]:gap-3">
           <a
-            class="whatsapp-button whatsapp-button--header w-full min-[521px]:w-auto"
+            class="whatsapp-button whatsapp-button--header w-auto shrink-0 whitespace-nowrap px-2 text-[13px] min-[360px]:flex-1 min-[521px]:w-auto min-[521px]:flex-none"
             href="https://wa.me/77074808008?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C."
             target="_blank"
             rel="noopener"
           >Написать в WhatsApp</a>
-          <a class="catalog__phone inline-flex min-h-11 items-center whitespace-nowrap font-body text-[15px] font-bold text-on-surface-variant no-underline focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-3" href="tel:+77074808008">+7 707 480 80 08</a>
+          <a class="catalog__phone inline-flex min-h-11 shrink-0 items-center whitespace-nowrap font-body text-[12px] font-bold text-on-surface-variant no-underline min-[360px]:text-[13px] focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-3" href="tel:+77074808008">+7 707 480 80 08</a>
         </div>
       </header>
 
       <main aria-labelledby="page-title">
-      <section class="hero" aria-labelledby="page-title">
-        <p class="hero__eyebrow">Прямая продажа от собственника</p>
-        <h1 id="page-title">Коммерческая недвижимость в Есике и Коктобе-1</h1>
-        <div class="hero__actions">
-          <a class="action-button" href="#objects">Смотреть объекты</a>
-          <a
-            class="action-button action-button--secondary"
-            href="https://wa.me/77074808008?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C."
-            target="_blank"
-            rel="noopener"
-          >Написать в WhatsApp</a>
+      <section class="hero px-4 pt-2 pb-4 sm:px-6 sm:pt-12 sm:pb-14 md:px-10 md:pt-16 md:pb-18 lg:px-20 lg:pt-20 lg:pb-24" aria-labelledby="page-title">
+        <p class="hero__eyebrow text-[12px] tracking-[0.08em] sm:text-[13px] sm:tracking-[0.12em]">Прямая продажа от собственника</p>
+        <h1 id="page-title" class="mx-auto mt-2 max-w-[820px] font-heading text-[19px] leading-[1.14] font-normal tracking-[0.02em] text-on-surface uppercase [text-wrap:balance] sm:mt-4 sm:text-[30px] sm:tracking-[0.065em] md:text-display">Коммерческая недвижимость в Есике и Коктобе-1</h1>
+        <div class="hero__actions mt-2 flex flex-col items-stretch gap-2 sm:mt-8 sm:flex-row sm:items-center sm:gap-3">
+          <a class="action-button w-full sm:w-auto" href="#objects">Смотреть объекты</a>
         </div>
       </section>
 
