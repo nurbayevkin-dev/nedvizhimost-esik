@@ -148,7 +148,7 @@ propertyList.innerHTML = properties
       <button class="property-card w-full min-w-0 overflow-hidden rounded-xl bg-surface text-left font-body text-on-surface shadow-level-1 transition-[box-shadow,transform] duration-200 hover:-translate-y-1 hover:shadow-level-2 focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-3" type="button" data-property-index="${index}">
         ${
           property.photos[0]
-            ? `<div class="aspect-[16/10] overflow-hidden bg-surface-container-high">
+            ? `<div class="aspect-[4/3] overflow-hidden bg-surface-container-high">
                 <img
                   class="property-card__image h-full w-full object-cover"
                   src="${property.photos[0]}"
