@@ -145,7 +145,7 @@ function getWhatsAppLink(property) {
 propertyList.innerHTML = properties
   .map(
     (property, index) => `
-      <button class="property-card" type="button" data-property-index="${index}">
+      <button class="property-card w-full min-w-0 overflow-hidden rounded-xl bg-surface text-left font-body text-on-surface shadow-level-1 transition-[box-shadow,transform] duration-200 hover:-translate-y-1 hover:shadow-level-2 focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-3" type="button" data-property-index="${index}">
         ${
           property.photos[0]
             ? `<div class="aspect-[16/10] overflow-hidden bg-surface-container-high">
@@ -158,10 +158,10 @@ propertyList.innerHTML = properties
               </div>`
             : ""
         }
-        <div class="property-card__content">
-          <h2 class="property-card__title">${property.name}</h2>
-          <p class="property-card__price">${property.price}</p>
-          <p class="property-card__location">${property.location}</p>
+        <div class="property-card__content p-2 md:p-4 lg:p-5">
+          <h2 class="property-card__title font-heading text-[12px] leading-[1.25] font-normal text-on-surface md:text-title">${property.name}</h2>
+          <p class="property-card__price mt-1 text-[12px] leading-[1.3] font-bold text-primary md:mt-2 md:text-lg">${property.price}</p>
+          <p class="property-card__location mt-2 hidden text-body text-on-surface-variant md:block">${property.location}</p>
         </div>
       </button>
     `,
