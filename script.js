@@ -161,7 +161,7 @@ propertyList.innerHTML = properties
         <div class="property-card__content p-2 md:p-4 lg:p-5">
           <h2 class="property-card__title font-heading text-[12px] leading-[1.25] font-normal text-on-surface md:text-title">${property.name}</h2>
           <p class="property-card__price mt-1 text-[12px] leading-[1.3] font-bold text-primary md:mt-2 md:text-lg">${property.price}</p>
-          <p class="property-card__location mt-2 hidden text-body text-on-surface-variant md:block">${property.location}</p>
+          <p class="property-card__location mt-1 truncate text-[12px] leading-[1.3] text-on-surface-variant md:mt-2 md:text-body">${property.location}</p>
         </div>
       </button>
     `,
