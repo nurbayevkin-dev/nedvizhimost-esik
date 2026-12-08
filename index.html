@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Продажа недвижимости в городе Есик и Коктобе-1" />
+    <title>Недвижимость в Есике</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #b8892b;
+        --color-on-primary: #2b2b2b;
+        --color-primary-container: #f3d27a;
+        --color-on-primary-container: #4e3810;
+        --color-surface: #fffdf9;
+        --color-surface-container: #f7f3eb;
+        --color-surface-container-high: #eeeae3;
+        --color-on-surface: #2b2b2b;
+        --color-on-surface-variant: #555555;
+        --color-outline: #8b7b5a;
+        --color-outline-variant: #d9cfbd;
+
+        --font-heading: Georgia, "Times New Roman", serif;
+        --font-body: Arial, Helvetica, sans-serif;
+
+        --text-display: clamp(1.875rem, 4.5vw, 3.25rem);
+        --text-display--line-height: 1.12;
+        --text-headline: clamp(1.75rem, 5vw, 2.625rem);
+        --text-headline--line-height: 1.15;
+        --text-title: 1.4375rem;
+        --text-title--line-height: 1.22;
+        --text-body: 1rem;
+        --text-body--line-height: 1.6;
+        --text-label: 0.8125rem;
+        --text-label--line-height: 1.4;
+
+        --radius-sm: 0.25rem;
+        --radius-md: 0.5rem;
+        --radius-lg: 0.75rem;
+        --radius-xl: 1rem;
+        --radius-pill: 1.75rem;
+
+        --shadow-level-1: 0 2px 6px rgb(52 43 32 / 12%);
+        --shadow-level-2: 0 8px 18px rgb(52 43 32 / 14%);
+        --shadow-level-3: 0 18px 50px rgb(58 46 30 / 12%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="catalog">
+      <header class="catalog__header flex flex-col items-start gap-4 rounded-lg border border-outline-variant bg-surface/90 px-4 py-3 shadow-level-1 min-[521px]:flex-row min-[521px]:items-center min-[521px]:justify-between">
+        <p class="catalog__brand m-0 font-heading text-label leading-[1.4] font-normal uppercase tracking-[0.12em] text-on-surface">Коммерческая недвижимость <span class="text-primary">·</span> Есик</p>
+        <div class="catalog__contact flex flex-col items-start gap-2 min-[521px]:flex-row min-[521px]:items-center min-[521px]:gap-3">
+          <a
+            class="whatsapp-button whatsapp-button--header w-full min-[521px]:w-auto"
+            href="https://wa.me/77074808008?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C."
+            target="_blank"
+            rel="noopener"
+          >Написать в WhatsApp</a>
+          <a class="catalog__phone inline-flex min-h-11 items-center whitespace-nowrap font-body text-[15px] font-bold text-on-surface-variant no-underline focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-3" href="tel:+77074808008">+7 707 480 80 08</a>
+        </div>
+      </header>
+
+      <main aria-labelledby="page-title">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="hero__eyebrow">Прямая продажа от собственника</p>
+        <h1 id="page-title">Коммерческая недвижимость в Есике и Коктобе-1</h1>
+        <div class="hero__actions">
+          <a class="action-button" href="#objects">Смотреть объекты</a>
+          <a
+            class="action-button action-button--secondary"
+            href="https://wa.me/77074808008?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D1%80%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C."
+            target="_blank"
+            rel="noopener"
+          >Написать в WhatsApp</a>
+        </div>
+      </section>
+
+      <section id="objects" class="property-list" aria-label="Список объектов"></section>
+      <section class="property-detail" aria-live="polite" hidden></section>
+      </main>
+
+      <footer class="catalog__footer">
+        <p>© 2026 · Прямая продажа от собственника · <a href="tel:+77074808008">+7 707 480 80 08</a></p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
