@@ -181,17 +181,17 @@ function showProperty(index) {
   propertyList.hidden = true;
   propertyDetail.hidden = false;
   propertyDetail.innerHTML = `
-    <button class="back-button" type="button">Назад</button>
-    <h1 class="property-detail__title">${property.name}</h1>
+    <button class="back-button ml-4 mt-4 inline-flex min-h-11 items-center justify-center rounded-pill border border-primary/32 bg-surface px-4 py-2 font-body text-[15px] font-bold text-on-surface hover:bg-primary-container focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-3 sm:ml-6 sm:mt-5" type="button">Назад</button>
+    <h1 class="property-detail__title break-words px-4 py-5 font-heading text-[20px] font-normal leading-[1.15] text-on-surface sm:px-6 sm:py-7 sm:text-headline">${property.name}</h1>
     ${
       property.photos.length
-        ? `<div class="property-detail__gallery" aria-label="Фотографии объекта">
+        ? `<div class="property-detail__gallery columns-2 gap-2 px-2 md:columns-3" aria-label="Фотографии объекта">
             ${property.photos
               .map(
                 (photo, photoIndex) => `
-                  <button class="property-detail__photo" type="button" data-property-index="${index}" data-photo-index="${photoIndex}" aria-label="Открыть фото крупно: ${property.name}">
+                  <button class="property-detail__photo mb-2 inline-block aspect-[4/3] w-full break-inside-avoid overflow-hidden rounded-xl border-0 bg-surface-container p-0 text-left align-top focus-visible:outline-3 focus-visible:outline-primary focus-visible:outline-offset-[-3px]" type="button" data-property-index="${index}" data-photo-index="${photoIndex}" aria-label="Открыть фото крупно: ${property.name}">
                     <img
-                      class="property-detail__image"
+                      class="property-detail__image block h-full w-full object-cover bg-surface-container"
                       src="${photo}"
                       alt="${property.name}"
                       ${photoIndex > 0 ? 'loading="lazy"' : ""}
@@ -205,9 +205,10 @@ function showProperty(index) {
     }
     ${
       video
-        ? `<section class="property-detail__video${video.isShort ? " property-detail__video--short" : ""}" aria-labelledby="video-title">
-            <h2 id="video-title">Видео</h2>
+        ? `<section class="property-detail__video mx-4 mt-5 sm:mx-6 sm:mt-6${video.isShort ? " property-detail__video--short" : ""}" aria-labelledby="video-title">
+            <h2 id="video-title" class="mb-3 font-heading text-title font-normal text-on-surface">Видео</h2>
             <iframe
+              class="block w-full rounded-xl border-0${video.isShort ? " mx-auto max-w-[360px] aspect-[9/16]" : " aspect-video"}"
               src="${video.url}"
               title="Видео объекта: ${property.name}"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -216,13 +217,13 @@ function showProperty(index) {
           </section>`
         : ""
     }
-    <div class="property-detail__content">
-      <p class="property-detail__price">${property.price}</p>
-      <dl class="property-detail__facts">
-        <div><dt>Площадь</dt><dd>${property.area}</dd></div>
-        <div>
-          <dt>Локация</dt>
-          <dd>${property.location}</dd>
+    <div class="property-detail__content p-5 pb-[88px] sm:p-6 sm:pb-6">
+      <p class="property-detail__price m-0 text-2xl font-bold text-primary">${property.price}</p>
+      <dl class="property-detail__facts my-7 grid gap-[18px]">
+        <div class="grid gap-[5px]"><dt class="text-[13px] font-bold tracking-[0.08em] text-on-surface-variant uppercase">Площадь</dt><dd class="m-0 text-body leading-[1.5] text-on-surface">${property.area}</dd></div>
+        <div class="grid gap-[5px]">
+          <dt class="text-[13px] font-bold tracking-[0.08em] text-on-surface-variant uppercase">Локация</dt>
+          <dd class="m-0 text-body leading-[1.5] text-on-surface">${property.location}</dd>
           ${
             property.mapUrl
               ? `<a class="property-detail__map-link" href="${property.mapUrl}" target="_blank" rel="noopener">Показать на карте 2ГИС</a>`
@@ -230,11 +231,11 @@ function showProperty(index) {
           }
         </div>
       </dl>
-      <div class="property-detail__description">
-        <h2>Описание</h2>
-        <p>${property.description}</p>
+      <div class="property-detail__description border-t border-primary/24 pt-6">
+        <h2 class="m-0 font-heading text-title font-normal text-on-surface">Описание</h2>
+        <p class="mt-3 mb-0 text-body leading-[1.6] text-on-surface-variant">${property.description}</p>
       </div>
-      <a class="whatsapp-button property-detail__whatsapp" href="${getWhatsAppLink(property)}" target="_blank" rel="noopener">Написать в WhatsApp</a>
+      <a class="whatsapp-button property-detail__whatsapp fixed right-5 bottom-3 left-5 z-[1] min-[521px]:static min-[521px]:mt-6" href="${getWhatsAppLink(property)}" target="_blank" rel="noopener">Написать в WhatsApp</a>
     </div>
   `;
 

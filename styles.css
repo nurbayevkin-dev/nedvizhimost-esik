@@ -67,19 +67,6 @@ body {
   text-align: center;
 }
 
-h1 {
-  max-width: 820px;
-  margin: 16px auto 0;
-  color: #2b2b2b;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(30px, 4.5vw, 52px);
-  font-weight: 400;
-  letter-spacing: 0.065em;
-  line-height: 1.12;
-  text-transform: uppercase;
-  text-wrap: balance;
-}
-
 .hero__actions {
   justify-content: center;
   flex-wrap: wrap;
@@ -120,75 +107,6 @@ h1 {
   outline-offset: 3px;
 }
 
-.property-detail {
-  overflow: hidden;
-  border: 1px solid rgb(255 255 255 / 65%);
-  border-radius: 24px 24px 0 0;
-  background: rgb(250 248 245 / 85%);
-  box-shadow: 0 18px 50px rgb(58 46 30 / 12%);
-}
-
-.back-button {
-  min-height: 44px;
-  margin: 20px 24px 0;
-  padding: 10px 16px;
-  border: 1px solid rgb(184 137 43 / 32%);
-  border-radius: 999px;
-  background: #fffdf9;
-  color: #2b2b2b;
-  font: inherit;
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.back-button:hover { background: #f3d27a; }
-
-.back-button:focus-visible {
-  outline: 3px solid rgb(184 137 43 / 58%);
-  outline-offset: 3px;
-}
-
-.property-detail__title {
-  margin: 0;
-  padding: 28px 24px;
-  color: #2b2b2b;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(28px, 5vw, 42px);
-  font-weight: 400;
-  line-height: 1.15;
-}
-
-.property-detail__gallery {
-  column-count: 2;
-  column-gap: 8px;
-  padding: 0 8px;
-}
-
-.property-detail__photo {
-  display: inline-block;
-  width: 100%;
-  margin: 0 0 8px;
-  padding: 0;
-  border: 0;
-  border-radius: 12px;
-  background: #f7f3eb;
-  cursor: zoom-in;
-  overflow: hidden;
-  break-inside: avoid;
-}
-
-.property-detail__photo:focus-visible {
-  outline: 3px solid rgb(184 137 43 / 58%);
-  outline-offset: -3px;
-}
-
-.property-detail__image {
-  display: block;
-  width: 100%;
-  height: auto;
-  background: #f7f3eb;
-}
 
 .photo-viewer-open {
   overflow: hidden;
@@ -261,63 +179,6 @@ h1 {
   outline-offset: 3px;
 }
 
-.property-detail__video {
-  margin: 24px 24px 0;
-}
-
-.property-detail__video h2 {
-  margin: 0 0 12px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 25px;
-  font-weight: 400;
-}
-
-.property-detail__video iframe {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  border-radius: 12px;
-}
-
-.property-detail__video--short iframe {
-  width: min(100%, 360px);
-  aspect-ratio: 9 / 16;
-  margin: 0 auto;
-}
-
-.property-detail__content { padding: 24px; }
-
-.property-detail__price {
-  margin: 0;
-  color: #b8892b;
-  font-size: 24px;
-  font-weight: 700;
-}
-
-.property-detail__facts {
-  display: grid;
-  gap: 18px;
-  margin: 28px 0;
-}
-
-.property-detail__facts div { display: grid; gap: 5px; }
-
-.property-detail__facts dt {
-  color: #777;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.property-detail__facts dd {
-  margin: 0;
-  color: #2b2b2b;
-  font-size: 16px;
-  line-height: 1.5;
-}
-
 .property-detail__map-link {
   display: inline-flex;
   align-items: center;
@@ -325,29 +186,6 @@ h1 {
   min-height: 44px;
   color: #87601c;
   font-weight: 700;
-}
-
-.property-detail__description {
-  padding-top: 24px;
-  border-top: 1px solid rgb(184 137 43 / 24%);
-}
-
-.property-detail__description h2 {
-  margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 25px;
-  font-weight: 400;
-}
-
-.property-detail__description p {
-  margin: 12px 0 0;
-  color: #444;
-  font-size: 16px;
-  line-height: 1.6;
-}
-
-@media (min-width: 900px) {
-  .property-detail__gallery { column-count: 3; }
 }
 
 @media (max-width: 520px) {
@@ -358,8 +196,6 @@ h1 {
   }
 
   .hero { padding: 52px 16px 60px; }
-  h1 { font-size: 28px; letter-spacing: 0.04em; }
-
   .hero__actions {
     align-items: stretch;
     flex-direction: column;
@@ -367,18 +203,5 @@ h1 {
   }
 
   .action-button { width: 100%; }
-  .property-detail { border-radius: 20px 20px 0 0; }
-  .back-button { margin: 16px 20px 0; }
-  .property-detail__title { padding: 20px; }
-  .property-detail__content { padding: 20px 20px 88px; }
-  .property-detail__video { margin: 20px 20px 0; }
   .catalog__footer { padding-bottom: 80px; }
-
-  .property-detail__whatsapp {
-    position: fixed;
-    right: 20px;
-    bottom: 12px;
-    left: 20px;
-    z-index: 1;
-  }
 }
